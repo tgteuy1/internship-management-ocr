@@ -1,0 +1,24 @@
+# ไฟล์เก็บ Key และการตั้งค่าต่างๆ
+.env
+.env.local
+serviceAccountKey.json
+config.py
+backend/config.py
+*.key
+*.pem
+
+# Node / Python
+node_modules/
+frontend/.next/
+__pycache__/
+*.pyc
+venv/
+.venv/
+uploads/
+
+# น้ำหนักโมเดล (ดึงจาก HuggingFace ตอน deploy — อย่า push ไฟล์ใหญ่)
+models/**/*.safetensors
+models/**/*.bin
+models/**/adapter_model.*
+*.pt
+*.pth
